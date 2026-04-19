@@ -1,4 +1,6 @@
-
+// candela croce 
+// comision 2 
+// legajo 123094/5
 PImage img;
 
 void setup(){  
